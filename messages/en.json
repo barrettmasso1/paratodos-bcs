@@ -1,0 +1,220 @@
+{
+  "nav": {
+    "que_es": "What is this?",
+    "marco_legal": "Legal framework",
+    "proceso": "Process",
+    "participar": "Get involved",
+    "quien": "Who we are",
+    "sesion": "Next session",
+    "preguntas": "FAQ",
+    "documentos": "Documents",
+    "contacto": "Contact",
+    "lang_toggle": "ES",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu"
+  },
+  "hero": {
+    "headline": "Our Region, Our Future",
+    "subheadline": "A conversation about how decisions get made in the Pacific South of BCS.",
+    "pullquote": "\"This is an exploration, not a proposal. We're here to listen and learn together.\"",
+    "cta_join": "Join the conversation",
+    "cta_support": "Support this exploration"
+  },
+  "whatIsThis": {
+    "section_title": "What is this?",
+    "body1": "The southern region of La Paz municipality — from Todos Santos through Pescadero, Cerritos, and the Pacific South communities — is growing rapidly. With that growth come real pressures on water, power, and development planning.",
+    "body2": "Decisions affecting our region are made an hour away, in La Paz. That's not a criticism — it's a structural observation: no system can prioritize an 11,000-person community when 300,000+ live an hour away.",
+    "body3": "Mexican law allows, through specific legal processes, for communities to create their own municipalities. Los Cabos did this in 1992.",
+    "body4_question": "Is that the right path for us?",
+    "body4_rest": "We don't know yet. That's why we're opening this conversation — with public sessions, surveys, technical studies, and full transparency."
+  },
+  "legalFramework": {
+    "section_title": "The legal framework",
+    "intro": "Creating a new municipality in BCS requires passing three legal gates — and they're intentionally high:",
+    "gate1_label": "Citizen petition",
+    "gate1_desc": "At least 33% of registered voters in the proposed territory must sign the formal petition (thousands of signatures — estimate pending the Stage I cartographic study).",
+    "gate2_label": "Plebiscite",
+    "gate2_desc": "At least 2/3 of citizens who vote must vote YES.",
+    "gate3_label": "State Congress",
+    "gate3_desc": "At least 2/3 of BCS State Deputies must approve.",
+    "legal_basis": "Legal basis: BCS State Constitution Arts. 64.XXXV and 122; Citizen Participation Law Arts. 14–31.",
+    "conclusion": "If we can't pass these three gates, we shouldn't create a new municipality. These exist to ensure no new municipality is created without genuine, demonstrated community support."
+  },
+  "process": {
+    "section_title": "The process, in stages",
+    "stage1_name": "Stage I — Foundation",
+    "stage1_duration": "2 months",
+    "stage1_cost": "600,000 MXN",
+    "stage1_items": [
+      "Promoter Committee formation",
+      "Public opinion survey (600 questionnaires)",
+      "Boundary cartographic study",
+      "Community sessions in Todos Santos, Pescadero, Cerritos"
+    ],
+    "stage2_name": "Stage II — Plebiscite",
+    "stage2_duration": "6 months",
+    "stage2_cost": "5,000,000 MXN",
+    "stage2_items": [
+      "Public information campaign",
+      "Signature collection",
+      "Formal filing with electoral authority",
+      "Community plebiscite"
+    ],
+    "stage3_name": "Stage III — Legislative approval",
+    "stage3_duration": "12 months",
+    "stage3_cost": "2.7M base + 1–3M lobbying",
+    "stage3_items": [
+      "State Congress lobbying",
+      "Municipal transition program",
+      "Municipal Development Plan"
+    ],
+    "commitment1_title": "Stage-gated funding.",
+    "commitment1_body": "We don't raise Stage II until Stage I deliverables are publicly published. If the community decides not to continue after Stage I, we stop.",
+    "commitment2_title": "Open books.",
+    "commitment2_body": "Every peso raised and every peso spent is published quarterly. Independent audit at the end of each stage.",
+    "commitment3_title": "Community veto.",
+    "commitment3_body": "At any point in the process, if community sentiment shifts, the Founding Committee will pause and consult publicly before proceeding."
+  },
+  "participate": {
+    "section_title": "Three ways to be part of this",
+    "card1_title": "Listen & Share",
+    "card1_body": "Attend a session (in person or online). Read the materials we publish. Share with neighbors. No commitment required. This is the most important step.",
+    "card1_cta": "Next session: Thursday May 28, 5pm — Plaza Todos Santos",
+    "card2_title": "Volunteer",
+    "card2_body": "Your time is worth as much as money. Ways to support without donating: session host, signature gatherer (Stage II), translator (Spanish ↔ English), designer / videographer / social media, accountant / legal review, community advisory committee, sector outreach.",
+    "card2_cta": "Sign up",
+    "card3_title": "Contribute",
+    "card3_body": "Any amount counts — from 50 pesos to 500,000+. Donations fund only the staged process: Stage I first, then Stage II only if the community decides to continue.",
+    "card3_interim": "While we complete PARA TODOS A.C.'s SAT tax registration, we offer two paths:",
+    "card3_optA_label": "Option A — Donate to the legal firm (Vita Insumos)",
+    "card3_optA_desc": "Immediate factura receipt.",
+    "card3_optB_label": "Option B — Donate to PARA TODOS A.C.",
+    "card3_optB_desc": "Factura status in process pending SAT registration (next 1–2 months).",
+    "card3_btnA": "Option A: Vita Insumos (with factura)",
+    "card3_btnB": "Option B: PARA TODOS A.C.",
+    "tiers": [
+      { "label": "Pueblo Supporter", "amount": "50 MXN" },
+      { "label": "Active Neighbor", "amount": "500 MXN" },
+      { "label": "Community Builder", "amount": "5,000 MXN" },
+      { "label": "Stage I Patron", "amount": "50,000 MXN" },
+      { "label": "Founding Underwriter", "amount": "500,000+ MXN" }
+    ]
+  },
+  "whoWeAre": {
+    "section_title": "This conversation is convened by your neighbors",
+    "body": "This conversation is convened by PARA TODOS A.C. — a Mexican civil association dedicated to improving quality of life in our communities.",
+    "committee_title": "Initial Founding Committee:",
+    "member1_name": "Sarai Torres",
+    "member1_role": "resident and co-founder",
+    "member2_name": "Barrett Masso",
+    "member2_role": "resident and co-founder",
+    "more_members": "More committee members to be announced as the group is built.",
+    "quote": "\"Two years ago we moved to Todos Santos from Los Cabos. We fell in love with this place — its people, its rhythms, its quiet stubbornness about staying itself even as everything around it changes.\n\nAs that love grew, we noticed something. This community has incredible neighbors — people who show up for each other, who try, who care. But the municipal structure isn't matching that energy. The roads aren't fixed. The trash piles. Water and power get more fragile each year. It's not because the money doesn't exist — it does. It's because the priorities are set an hour away in La Paz, by people who don't live here.\n\nWe're not asking anyone to vote yes or no. We're asking: is it time to have an honest conversation about whether this region should be making more of its own decisions? The town we love is growing fast. If we keep growing without the means to support that growth, we lose what makes this place worth loving.\"",
+    "quote_attribution": "— Sarai Torres & Barrett Masso"
+  },
+  "nextSession": {
+    "section_title": "Join the conversation",
+    "event_label": "First community session",
+    "event_date": "Thursday May 28, 2026",
+    "event_time": "5:00 PM",
+    "event_location": "Plaza Todos Santos",
+    "event_language": "Bilingual — Spanish primary, English translation available",
+    "form_placeholder_title": "Registration opening soon",
+    "form_placeholder_body": "Registration for the session will open shortly. Email us at hola@paratodosbcs.mx to reserve your spot.",
+    "also_online": "If you can't attend in person, we also offer online sessions (Zoom), a WhatsApp info group, and email recaps after each session."
+  },
+  "faq": {
+    "section_title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Will my taxes go up?",
+        "a": "Not for federal or state taxes — those don't change. Municipal taxes (property tax, etc.) would be decided by a new local cabildo, which could set them the same, lower, or higher based on priorities agreed by the community and its elected representatives."
+      },
+      {
+        "q": "Will I still be able to own and sell my property?",
+        "a": "Yes. Property rights don't change. This is a municipal governance initiative, not a change in property rights."
+      },
+      {
+        "q": "Is this an outsider land-grab?",
+        "a": "No. It's an initiative convened by local residents under PARA TODOS A.C. with open books. The process legally requires 2/3 of voting residents' approval in a plebiscite — that's decided by the community, not by individuals or particular interests."
+      },
+      {
+        "q": "What about my FM3 or residency?",
+        "a": "Nothing. Your federal immigration status doesn't change with a municipal change."
+      },
+      {
+        "q": "What happens if this fails midway?",
+        "a": "The process is staged. If the community decides not to continue after Stage I, we stop — and unused funds remain in the civil association's custody for related community-improvement uses, with full transparency."
+      },
+      {
+        "q": "Who decides the boundaries of the new municipality?",
+        "a": "The community, based on a technical cartographic study (part of Stage I) that analyzes multiple scenarios: e.g., Pacific coast only, or Pacific coast plus East Cape (Los Barriles, La Ribera). The result is presented to the community for discussion before any decision."
+      },
+      {
+        "q": "Who is Vita Insumos?",
+        "a": "Vita Insumos México is a Mexican consultancy contracted by PARA TODOS A.C. to manage the technical and legal process. It doesn't decide the outcome — it only provides contracted services. Its detailed proposal is publicly available."
+      },
+      {
+        "q": "How do I know funds are used correctly?",
+        "a": "Public quarterly financial reports. Independent audit at the end of each stage. Public expense ledger published online. Plus the stage-gating commitment: we don't raise the next stage's funds until current stage deliverables are public."
+      },
+      {
+        "q": "When can I see the full deck or attend a session?",
+        "a": "The first community forum is Thursday May 28, 5pm at Plaza Todos Santos. Register above to receive updates. The full deck is also available for download in the Documents section."
+      }
+    ]
+  },
+  "documents": {
+    "section_title": "Documents",
+    "coming_soon": "Coming soon",
+    "download": "Download",
+    "items": [
+      {
+        "title": "Full Deck — Español",
+        "description": "Complete 14-slide presentation (PDF, Spanish)",
+        "href": "/documents/deck-es.pdf",
+        "available": true
+      },
+      {
+        "title": "Full Deck — English",
+        "description": "Complete 14-slide presentation (PDF)",
+        "href": "/documents/deck-en.pdf",
+        "available": true
+      },
+      {
+        "title": "Vita Insumos Proposal",
+        "description": "Technical and cost proposal from the legal firm (PDF, 6 pages)",
+        "href": "/documents/vita-insumos-proposal.pdf",
+        "available": true
+      },
+      {
+        "title": "PARA TODOS A.C. — Bylaws",
+        "description": "Civil association bylaws",
+        "href": null,
+        "available": false
+      },
+      {
+        "title": "Stage I Report",
+        "description": "Available upon completion of Stage I",
+        "href": null,
+        "available": false
+      },
+      {
+        "title": "Quarterly Financial Report",
+        "description": "First report available in 3 months",
+        "href": null,
+        "available": false
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "A community conversation about the future of the Pacific South of BCS.",
+    "contact_title": "Contact",
+    "email": "hola@paratodosbcs.mx",
+    "location": "Pacific South of BCS, Mexico",
+    "legal_name": "PARA TODOS A.C. — Civil association registered in Mexico",
+    "privacy_policy": "Privacy policy",
+    "last_updated": "Updated:",
+    "credits": "Photo credits"
+  }
+}

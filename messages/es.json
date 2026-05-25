@@ -1,0 +1,220 @@
+{
+  "nav": {
+    "que_es": "¿Qué es?",
+    "marco_legal": "Marco legal",
+    "proceso": "Proceso",
+    "participar": "Participar",
+    "quien": "¿Quiénes somos?",
+    "sesion": "Próxima sesión",
+    "preguntas": "Preguntas",
+    "documentos": "Documentos",
+    "contacto": "Contacto",
+    "lang_toggle": "EN",
+    "menu_open": "Abrir menú",
+    "menu_close": "Cerrar menú"
+  },
+  "hero": {
+    "headline": "Nuestra Región, Nuestro Futuro",
+    "subheadline": "Una conversación sobre cómo se toman las decisiones que afectan nuestras comunidades del Pacífico Sur.",
+    "pullquote": "\"Esto es una exploración, no una propuesta. Estamos aquí para escuchar y aprender juntos.\"",
+    "cta_join": "Únete a la conversación",
+    "cta_support": "Apoya esta exploración"
+  },
+  "whatIsThis": {
+    "section_title": "¿De qué se trata?",
+    "body1": "La región sur del municipio de La Paz — desde Todos Santos hasta Pescadero, Cerritos, y comunidades del Pacífico Sur — está creciendo rápidamente. Con ese crecimiento vienen presiones reales sobre el agua, la energía, y la planeación del desarrollo.",
+    "body2": "Las decisiones que afectan nuestra región se toman a una hora de distancia, en La Paz. Eso no es una crítica — es una observación estructural: ningún sistema puede priorizar a una comunidad de 11,000 personas cuando 300,000+ viven a una hora.",
+    "body3": "La ley mexicana permite, bajo procesos específicos, que las comunidades creen sus propios municipios. Los Cabos lo hizo en 1992.",
+    "body4_question": "¿Es ese el camino correcto para nosotros?",
+    "body4_rest": "No lo sabemos todavía. Por eso estamos abriendo esta conversación — con sesiones públicas, encuestas, estudios técnicos, y total transparencia."
+  },
+  "legalFramework": {
+    "section_title": "El marco legal",
+    "intro": "Crear un nuevo municipio en BCS requiere pasar tres puertas legales — y son altas a propósito:",
+    "gate1_label": "Petición ciudadana",
+    "gate1_desc": "Al menos 33% de los ciudadanos registrados en el padrón electoral del territorio propuesto deben firmar la petición formal (miles de firmas — estimación pendiente del estudio cartográfico de la Etapa I).",
+    "gate2_label": "Plebiscito",
+    "gate2_desc": "Al menos 2/3 de los ciudadanos que voten en el plebiscito deben votar SÍ.",
+    "gate3_label": "Congreso del Estado",
+    "gate3_desc": "Al menos 2/3 de los Diputados del Congreso de BCS deben aprobar.",
+    "legal_basis": "Fundamento: Constitución Política del Estado de BCS, Arts. 64.XXXV y 122; Ley de Participación Ciudadana, Arts. 14–31.",
+    "conclusion": "Si no podemos pasar estas tres puertas, no debemos crear un nuevo municipio. Estas existen para garantizar que solo se cree con apoyo comunitario genuino y demostrado."
+  },
+  "process": {
+    "section_title": "El proceso por etapas",
+    "stage1_name": "Etapa I — Fundación",
+    "stage1_duration": "2 meses",
+    "stage1_cost": "600,000 MXN",
+    "stage1_items": [
+      "Formación del Comité Promotor",
+      "Encuesta de opinión pública (600 cuestionarios)",
+      "Estudio cartográfico de delimitación",
+      "Sesiones comunitarias en Todos Santos, Pescadero, Cerritos"
+    ],
+    "stage2_name": "Etapa II — Plebiscito",
+    "stage2_duration": "6 meses",
+    "stage2_cost": "5,000,000 MXN",
+    "stage2_items": [
+      "Campaña informativa pública",
+      "Recolección de firmas",
+      "Solicitud formal ante autoridad electoral",
+      "Plebiscito comunitario"
+    ],
+    "stage3_name": "Etapa III — Aprobación legislativa",
+    "stage3_duration": "12 meses",
+    "stage3_cost": "2.7M base + 1–3M cabildeo",
+    "stage3_items": [
+      "Cabildeo ante el Congreso del Estado",
+      "Programa de transición municipal",
+      "Plan de Desarrollo Municipal"
+    ],
+    "commitment1_title": "Financiamiento por etapas.",
+    "commitment1_body": "No levantamos fondos para la Etapa II hasta que los entregables de la Etapa I estén publicados públicamente. Si la comunidad decide no continuar después de la Etapa I, paramos.",
+    "commitment2_title": "Libros abiertos.",
+    "commitment2_body": "Cada peso recaudado y cada peso gastado se publica trimestralmente. Auditoría independiente al final de cada etapa.",
+    "commitment3_title": "Veto comunitario.",
+    "commitment3_body": "En cualquier punto del proceso, si el sentir comunitario cambia, el Comité Promotor pausará y consultará públicamente antes de proceder."
+  },
+  "participate": {
+    "section_title": "Tres maneras de participar",
+    "card1_title": "Escuchar y Compartir",
+    "card1_body": "Atiende una sesión (presencial u online). Lee los materiales que publicamos. Comparte con tus vecinos. Sin compromiso. Este es el paso más importante.",
+    "card1_cta": "Próxima sesión: Jueves 28 de Mayo, 5pm — Plaza Todos Santos",
+    "card2_title": "Voluntario",
+    "card2_body": "Tu tiempo vale tanto como el dinero. Maneras de apoyar sin donar: anfitrión de sesión, recolector de firmas (Etapa II), traductor (español ↔ inglés), diseñador / videógrafo / redes sociales, contador / revisión legal, comité asesor comunitario, outreach a sectores específicos.",
+    "card2_cta": "Inscríbete",
+    "card3_title": "Aportar",
+    "card3_body": "Cualquier monto cuenta — de 50 pesos a 500,000+ pesos. Las donaciones financian solamente el proceso por etapas: primero la Etapa I, después la Etapa II solo si la comunidad decide continuar.",
+    "card3_interim": "Mientras completamos el registro fiscal SAT de PARA TODOS A.C., ofrecemos dos caminos:",
+    "card3_optA_label": "Opción A — Donar al despacho legal (Vita Insumos)",
+    "card3_optA_desc": "Recibo de factura inmediato.",
+    "card3_optB_label": "Opción B — Donar a PARA TODOS A.C.",
+    "card3_optB_desc": "Factura en proceso, esperando registro SAT (próximos 1–2 meses).",
+    "card3_btnA": "Opción A: Vita Insumos (con factura)",
+    "card3_btnB": "Opción B: PARA TODOS A.C.",
+    "tiers": [
+      { "label": "Vecino del Pueblo", "amount": "50 MXN" },
+      { "label": "Vecino Activo", "amount": "500 MXN" },
+      { "label": "Constructor Comunitario", "amount": "5,000 MXN" },
+      { "label": "Patrón Etapa I", "amount": "50,000 MXN" },
+      { "label": "Fundador", "amount": "500,000+ MXN" }
+    ]
+  },
+  "whoWeAre": {
+    "section_title": "Esta conversación está convocada por tus vecinos",
+    "body": "Esta conversación es convocada por PARA TODOS A.C. — una asociación civil mexicana dedicada a mejorar la calidad de vida en nuestras comunidades.",
+    "committee_title": "Comité Promotor Inicial:",
+    "member1_name": "Sarai Torres",
+    "member1_role": "vecina y co-fundadora",
+    "member2_name": "Barrett Masso",
+    "member2_role": "vecino y co-fundador",
+    "more_members": "Más miembros del comité por anunciar conforme se construye el grupo.",
+    "quote": "\"Hace dos años nos mudamos a Todos Santos desde Los Cabos. Nos enamoramos de este lugar — su gente, sus ritmos, su terquedad silenciosa por seguir siendo lo que es a pesar de que todo a su alrededor cambia.\n\nMientras crecía ese cariño, notamos algo. Esta comunidad tiene vecinos increíbles — gente que se presenta por los demás, que se esfuerza, que cuida. Pero la estructura municipal no está acompañando esa energía. Las calles no se arreglan. La basura se acumula. El agua y la luz son más frágiles cada año. No es porque el dinero no exista — sí existe. Es porque las prioridades se deciden a una hora de distancia, en La Paz, por personas que no viven aquí.\n\nNo le estamos pidiendo a nadie que vote sí o no. Estamos preguntando: ¿es momento de tener una conversación honesta sobre si esta región debería tomar más de sus propias decisiones? El pueblo que amamos está creciendo rápido. Si seguimos creciendo sin los recursos para sostener ese crecimiento, perdemos lo que hace que este lugar valga la pena.\"",
+    "quote_attribution": "— Sarai Torres y Barrett Masso"
+  },
+  "nextSession": {
+    "section_title": "Únete a la conversación",
+    "event_label": "Primera sesión comunitaria",
+    "event_date": "Jueves 28 de Mayo, 2026",
+    "event_time": "5:00 PM",
+    "event_location": "Plaza Todos Santos",
+    "event_language": "Bilingüe — español primario, traducción al inglés disponible",
+    "form_placeholder_title": "Registro próximamente",
+    "form_placeholder_body": "El registro para la sesión abrirá en breve. Escríbenos a hola@paratodosbcs.mx para reservar tu lugar.",
+    "also_online": "Si no puedes asistir presencialmente, también ofrecemos sesión online (Zoom), grupo de WhatsApp informativo, y resúmenes por email después de cada sesión."
+  },
+  "faq": {
+    "section_title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Esto significa que mis impuestos van a subir?",
+        "a": "No para impuestos federales o estatales — esos no cambian. Los impuestos municipales (predial, etc.) los decidiría un nuevo cabildo local, que podría establecerlos iguales, más bajos, o más altos según las prioridades acordadas por la comunidad y sus representantes electos."
+      },
+      {
+        "q": "¿Voy a poder seguir siendo dueño y vender mi propiedad?",
+        "a": "Sí. Los derechos de propiedad no cambian. Esta es una iniciativa de gobernanza municipal, no de cambio de derechos de propiedad."
+      },
+      {
+        "q": "¿Esto es un intento de \"land grab\" de extranjeros?",
+        "a": "No. Es una iniciativa convocada por residentes locales bajo PARA TODOS A.C. con libros abiertos. El proceso requiere por ley la aprobación de 2/3 de los residentes que voten en el plebiscito — eso lo decide la comunidad, no individuos ni intereses particulares."
+      },
+      {
+        "q": "¿Qué pasa con mi FM3 o residencia?",
+        "a": "Nada. Tu status migratorio federal no cambia con un cambio municipal."
+      },
+      {
+        "q": "¿Qué pasa si esto fracasa a medio camino?",
+        "a": "El proceso es por etapas. Si la comunidad decide no continuar después de la Etapa I, paramos — y los fondos no usados se quedan en custodia de la asociación civil para usos relacionados con la mejora comunitaria, con transparencia total."
+      },
+      {
+        "q": "¿Quién decide los límites del nuevo municipio?",
+        "a": "La comunidad, con base en un estudio técnico cartográfico (parte de la Etapa I) que analiza varios escenarios: por ejemplo, solo la costa Pacífico, o costa Pacífico más Cabo del Este (Los Barriles, La Ribera). El resultado se presenta a la comunidad para discusión antes de cualquier decisión."
+      },
+      {
+        "q": "¿Quién es Vita Insumos?",
+        "a": "Vita Insumos México es una consultoría mexicana contratada por PARA TODOS A.C. para gestionar el proceso técnico y legal. No decide el resultado — solo provee los servicios contratados. Su propuesta detallada está disponible públicamente."
+      },
+      {
+        "q": "¿Cómo sé que los fondos se usan correctamente?",
+        "a": "Reportes financieros públicos trimestrales. Auditoría independiente al final de cada etapa. Libro mayor de gastos publicado en línea. Y el compromiso de stage-gating: no levantamos fondos para la siguiente etapa hasta que los entregables de la actual sean públicos."
+      },
+      {
+        "q": "¿Cuándo puedo ver el deck completo o asistir a una sesión?",
+        "a": "El primer foro comunitario es jueves 28 de mayo, 5pm en Plaza Todos Santos. Regístrate arriba para recibir actualizaciones. El deck completo también está disponible para descarga en la sección Documentos."
+      }
+    ]
+  },
+  "documents": {
+    "section_title": "Documentos",
+    "coming_soon": "Próximamente",
+    "download": "Descargar",
+    "items": [
+      {
+        "title": "Deck completo — Español",
+        "description": "Presentación completa de 14 diapositivas (PDF)",
+        "href": "/documents/deck-es.pdf",
+        "available": true
+      },
+      {
+        "title": "Deck completo — English",
+        "description": "Full 14-slide presentation deck (PDF)",
+        "href": "/documents/deck-en.pdf",
+        "available": true
+      },
+      {
+        "title": "Propuesta Vita Insumos",
+        "description": "Propuesta técnica y de costos del despacho legal (PDF, 6 páginas)",
+        "href": "/documents/vita-insumos-proposal.pdf",
+        "available": true
+      },
+      {
+        "title": "PARA TODOS A.C. — Estatutos",
+        "description": "Estatutos de la asociación civil",
+        "href": null,
+        "available": false
+      },
+      {
+        "title": "Reporte de Etapa I",
+        "description": "Disponible al concluir la Etapa I",
+        "href": null,
+        "available": false
+      },
+      {
+        "title": "Reporte financiero trimestral",
+        "description": "Primer reporte disponible en 3 meses",
+        "href": null,
+        "available": false
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Una conversación comunitaria sobre el futuro del Pacífico Sur de BCS.",
+    "contact_title": "Contacto",
+    "email": "hola@paratodosbcs.mx",
+    "location": "Pacífico Sur de BCS, México",
+    "legal_name": "PARA TODOS A.C. — Asociación Civil registrada en México",
+    "privacy_policy": "Política de privacidad",
+    "last_updated": "Actualizado:",
+    "credits": "Créditos fotográficos"
+  }
+}
