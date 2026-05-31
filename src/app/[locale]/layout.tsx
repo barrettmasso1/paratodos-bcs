@@ -39,8 +39,8 @@ export async function generateMetadata({
       template: "%s · PARA TODOS A.C.",
     },
     description: isEn
-      ? "A community conversation about how decisions get made in the Pacific South of BCS. Session: Thursday May 28, 5pm, Plaza Todos Santos."
-      : "Una conversación comunitaria sobre cómo se toman las decisiones que afectan al Pacífico Sur de BCS. Sesión: jueves 28 de mayo, 5pm, Plaza Todos Santos.",
+      ? "A community conversation about how decisions get made in the Pacific South of BCS. Session: Thursday May 28, 5:30pm, Plaza Todos Santos."
+      : "Una conversación comunitaria sobre cómo se toman las decisiones que afectan al Pacífico Sur de BCS. Sesión: jueves 28 de mayo, 5:30pm, Plaza Todos Santos.",
     openGraph: {
       title: isEn
         ? "Our Region, Our Future — PARA TODOS A.C."
