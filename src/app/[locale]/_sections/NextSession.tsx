@@ -1,5 +1,4 @@
 import { useTranslations } from "next-intl";
-import { MapPin, Calendar, Clock, Globe } from "lucide-react";
 
 export default function NextSession() {
   const t = useTranslations("nextSession");
@@ -17,32 +16,6 @@ export default function NextSession() {
         >
           {t("section_title")}
         </h2>
-
-        {/* Featured event block */}
-        <div className="bg-white/10 border border-white/20 rounded-2xl p-8 mb-10">
-          <p className="text-sand-cream font-semibold text-sm uppercase tracking-widest mb-6">
-            {t("event_label")}
-          </p>
-
-          <div className="space-y-4">
-            <div className="flex items-center gap-3 text-white">
-              <Calendar size={20} className="text-sunset-coral shrink-0" aria-hidden="true" />
-              <span className="text-lg font-semibold">{t("event_date")}</span>
-            </div>
-            <div className="flex items-center gap-3 text-white">
-              <Clock size={20} className="text-sunset-coral shrink-0" aria-hidden="true" />
-              <span className="text-lg font-semibold">{t("event_time")}</span>
-            </div>
-            <div className="flex items-center gap-3 text-white">
-              <MapPin size={20} className="text-sunset-coral shrink-0" aria-hidden="true" />
-              <span className="text-lg font-semibold">{t("event_location")}</span>
-            </div>
-            <div className="flex items-center gap-3 text-white/70">
-              <Globe size={20} className="text-ocean-mid shrink-0" aria-hidden="true" />
-              <span className="text-base">{t("event_language")}</span>
-            </div>
-          </div>
-        </div>
 
         {/* Signup form container */}
         {/* TODO: paste GHL form embed snippet here (Form 1 — Session Signup) */}
